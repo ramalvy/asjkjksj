@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>selamat malam</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eb83cc;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            
+        }
+        .card {
+            background-color: #ffffff;
+            width: 350px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            text-align: center;
+            padding: 20px;
+        }
+        .card img {
+            width: 100%;
+            height: auto;
+            border-radius: 15px 15px 0 0;
+        }
+        .card h1 {
+            color: #e45eb7;
+            margin: 20px 0 10px;
+            font-size: 24px;
+        }
+        .card p {
+            color: #555;
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+        .button {
+            background-color: #d53a47;
+            color: #ffffff;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            text-decoration: none;
+            font-size: 14px;
+        } 
+        .button:hover {
+            background-color: #b3303b;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>good night sayang</h1>
+        <p>
+            sayangggg, aku tahu hari ini kamu cape banget. badan rasany lemas, hati juga kaya lagi penuh awan gelap, 
+            ya? sini biar aku jadi tempat kamu bersandar. aku ngga mau lihat kamu ngelawan semuany sendirian.
+            klo boleh jujur, aku tuh pengen banget sekarang ada di sebelah kamu. pengen mijitin pundak kamu, elus 
+            rambut kamu, pelukan erat erat dan ambilin segelas minuman hangat yang bisa bikin semua lelah kamu larut. 
+            terus bilang pelan pelan klo semua akan baik baik aja. pengen jadi orang yang bikin kamu
+            merasa aman, nyaman, dan ngga perlu pura pura kuat di depanku. kamu tuh rumah buat hati aku, dan aku pengen 
+            jadi rumah buat hati kamu juga. jadi klo cape, pulanglah ke aku. klo bad mood, biar aku yang pelan pelan 
+            ngambil alih senyummu. kamu itu paling cantik klo senyum. kamu tuh udah berjuang keras banget, dan aku bangga 
+            sama kamu. klo dunia terasa berat, kita bisa bawa masalahny ke sini, kita 
+            rembugin, atau klo terlalu berat, ya kita ketawain aja bareng bareng sampe lupa kalau itu masalah. kamu 
+            itu berharga banget buat aku, dan ngga ada bad mood atau rasa cape yang bisa bikin aku berhenti sayang sama 
+            kamu.jadi, ayooo senyumny keluar lagi, walaupun sedikit, biar aku tahu kalau hatimu pelan pelan pulih.
+        </p>
+    </div>
+<audio autoplay loop>
+    <source src="audio/aaa.mp3" type=" audio/mpeg" />
+  </audio>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const audio = document.querySelector("audio");
+      const userInteraction = () => {
+        audio.play();
+        document.removeEventListener("click", userInteraction);
+      };
+      document.addEventListener("click", userInteraction);
+    });
+  </script>
+</body>
+</html> 
